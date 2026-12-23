@@ -1,10 +1,10 @@
-Origin: AbdullRrpoDev
+Origin: Abdullah Repo
 Label: Abdull repo
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm
 Components: main
-Description: Официальный репозиторий AbdullRrpoDev для Cydia
+Description: Abdullah repo 
 
 
