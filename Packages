@@ -7,7 +7,7 @@ Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
 Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (< 1.1)
 Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
 Provides: appsync, net.angelxwind.appsyncunified
-Filename: ./debs/ai.akemi.appsyncunified_116.0_iphoneos-arm.akemi-git-235aca6cddfbdc9fa87fcb5b2aec2df37ed6d65a.deb
+Filename: debs/ai.akemi.appsyncunified_116.0_iphoneos-arm.akemi-git-235aca6cddfbdc9fa87fcb5b2aec2df37ed6d65a.deb
 Size: 51658
 MD5sum: 536009a11dad57e48a5563224eaffaff
 SHA1: e0fa412cb3c26718887edd834804c88909297079
@@ -25,7 +25,7 @@ Architecture: iphoneos-arm
 Maintainer: Adrien Ruest-Lorquet
 Installed-Size: 89
 Depends: firmware (>= 5.0), ai.akemi.appsyncunified | net.angelxwind.appsyncunified | com.linusyang.appsync, com.autopear.installipa | ai.akemi.appinst
-Filename: ./debs/ca.adrien.appdrop_3.2.1.1_iphoneos-arm.deb
+Filename: debs/ca.adrien.appdrop_3.2.1.1_iphoneos-arm.deb
 Size: 736536
 MD5sum: 4633049c6e9102e8b773243d6eca5625
 SHA1: 4f14510c7ed4002338eb98ef54e1b3a488540aab
@@ -45,11 +45,27 @@ Architecture: iphoneos-arm
 Maintainer: ILegacyAbdullah
 Installed-Size: 380
 Depends: firmware (>= 7.0)
-Filename: ./debs/com.ilegacy.store_0.0.1-10+debug_iphoneos-arm.deb
+Filename: debs/com.ilegacy.store_0.0.1-10+debug_iphoneos-arm.deb
 Size: 244428
 MD5sum: 57ab0689dd9189353bac813b422724b4
 SHA1: 4d47bab6ce0b9fbf1092afd4857e3e0a8f3a8d4f
 SHA256: a57faf29968deea0d632eecf65f90fed4e09d37c9db420eaef6f76ec0316fb18
+Section: Applications
+Description: Official iLegacy application store.
+Author: ILegacyAbdullah
+Name: iLegacy Store
+
+Package: com.ilegacy.store
+Version: 0.0.1-14+debug
+Architecture: iphoneos-arm
+Maintainer: ILegacyAbdullah
+Installed-Size: 384
+Depends: firmware (>= 7.0)
+Filename: debs/com.ilegacy.store_0.0.1-14+debug_iphoneos-arm.deb
+Size: 248386
+MD5sum: aba04ad55f0170c0d24bb53cb6c064d8
+SHA1: 26bbfddc2fe0f19c2acb78d1a2865460cd1972af
+SHA256: 6d30913e500fd5a8b8312e526b2e4f1b1ac523b9957dc4d3cdef41fd137ee441
 Section: Applications
 Description: Official iLegacy application store.
 Author: ILegacyAbdullah
@@ -61,7 +77,7 @@ Architecture: iphoneos-arm
 Maintainer: ILegacyAbdullah
 Installed-Size: 356
 Depends: firmware (>= 7.0)
-Filename: ./debs/com.ilegacy.store_0.0.1-3+debug_iphoneos-arm.deb
+Filename: debs/com.ilegacy.store_0.0.1-3+debug_iphoneos-arm.deb
 Size: 238552
 MD5sum: fb1200404f2fb03bb957a9969614b6d2
 SHA1: af0cfb69bac460512458cb2f6812b33060b433e8
@@ -77,7 +93,7 @@ Architecture: iphoneos-arm
 Maintainer: ILegacyAbdullah
 Installed-Size: 360
 Depends: firmware (>= 7.0)
-Filename: ./debs/com.ilegacy.store_0.0.1-4+debug_iphoneos-arm.deb
+Filename: debs/com.ilegacy.store_0.0.1-4+debug_iphoneos-arm.deb
 Size: 240516
 MD5sum: 15238477cd3838bb31bc46df2f0b50ac
 SHA1: 58557ccdc5d4da18403edf77964f64b0ae1a545c
@@ -93,7 +109,7 @@ Architecture: iphoneos-arm
 Maintainer: ILegacyAbdullah
 Installed-Size: 360
 Depends: firmware (>= 7.0)
-Filename: ./debs/com.ilegacy.store_0.0.1-5+debug_iphoneos-arm.deb
+Filename: debs/com.ilegacy.store_0.0.1-5+debug_iphoneos-arm.deb
 Size: 242186
 MD5sum: 63b65e9580acfc9f55579ce7acd9bebb
 SHA1: e5a496db543bac75902cf9c210640c09b7134769
@@ -109,7 +125,7 @@ Architecture: iphoneos-arm
 Maintainer: ILegacyAbdullah
 Installed-Size: 376
 Depends: firmware (>= 7.0)
-Filename: ./debs/com.ilegacy.store_0.0.1-6+debug_iphoneos-arm.deb
+Filename: debs/com.ilegacy.store_0.0.1-6+debug_iphoneos-arm.deb
 Size: 242660
 MD5sum: 843aefebe8992125bc51df24981a1559
 SHA1: 28495e4cf64e7b3ad663f79328137454983fa07c
@@ -125,7 +141,7 @@ Architecture: iphoneos-arm
 Maintainer: ILegacyAbdullah
 Installed-Size: 376
 Depends: firmware (>= 7.0)
-Filename: ./debs/com.ilegacy.store_0.0.1-7+debug_iphoneos-arm.deb
+Filename: debs/com.ilegacy.store_0.0.1-7+debug_iphoneos-arm.deb
 Size: 242866
 MD5sum: 0b1f588d12430ee5e8cc54da649e9c67
 SHA1: 6123d92f0114cd5a0591b22bd80cb6cd1a3c1198
@@ -141,7 +157,7 @@ Architecture: iphoneos-arm
 Maintainer: ILegacyAbdullah
 Installed-Size: 376
 Depends: firmware (>= 7.0)
-Filename: ./debs/com.ilegacy.store_0.0.1-8+debug_iphoneos-arm.deb
+Filename: debs/com.ilegacy.store_0.0.1-8+debug_iphoneos-arm.deb
 Size: 243040
 MD5sum: 37d390acbf1be6c622207075fdebdf53
 SHA1: 3bd34b4d33a13e6e9f4f3e8a08a6bbc102d3cfec
@@ -157,7 +173,7 @@ Architecture: iphoneos-arm
 Maintainer: ILegacyAbdullah
 Installed-Size: 380
 Depends: firmware (>= 7.0)
-Filename: ./debs/com.ilegacy.store_0.0.1-9+debug_iphoneos-arm.deb
+Filename: debs/com.ilegacy.store_0.0.1-9+debug_iphoneos-arm.deb
 Size: 245824
 MD5sum: e4a1c7c99e6451d9183e54ff8b85fe96
 SHA1: 1f9afaeacee538da39f9d42a4f772f3d725ed080
@@ -173,7 +189,7 @@ Architecture: iphoneos-arm
 Maintainer: tihmstar
 Depends: firmware (>= 6.0)
 Conflicts: cy+cpu.arm64
-Filename: ./debs/kloader-1.0.0.deb
+Filename: debs/kloader-1.0.0.deb
 Size: 7982
 MD5sum: 16347bf66c0c84e4870d2cbba42d1dee
 SHA1: 58194352911aa3ae03dafbc88ddb6f247818ee8f
@@ -192,7 +208,7 @@ Version: 1.0
 Architecture: iphoneos-arm
 Maintainer: tihmstar
 Depends: firmware (>= 6.0)
-Filename: ./debs/libcrippy-1.0.0.deb
+Filename: debs/libcrippy-1.0.0.deb
 Size: 15858
 MD5sum: d0057e3946594ac6c18b7112383955e5
 SHA1: 175bfec615f2c802a1c0c74ffca649664f036001
@@ -208,7 +224,7 @@ Version: 1.0
 Architecture: iphoneos-arm
 Maintainer: tihmstar
 Depends: firmware (>= 6.0), libcrippy-1.0.0
-Filename: ./debs/libpartialzip-1.0.0.deb
+Filename: debs/libpartialzip-1.0.0.deb
 Size: 6830
 MD5sum: ab609167a1653beda05eb2876f2500bd
 SHA1: cf24410d852a756df9869e99dc3e0075baed092d
@@ -224,7 +240,7 @@ Version: 1.0.2
 Architecture: iphoneos-arm
 Maintainer: tihmstar
 Depends: openssl, libcrippy-1.0.0, libpartialzip-1.0.0, curl, kloader, firmware (>= 6.0)
-Filename: ./debs/org.tihmstar.kDFUApp-1.0.2.deb
+Filename: debs/org.tihmstar.kDFUApp-1.0.2.deb
 Size: 80458
 MD5sum: d2fb236c946705c835a08f844527f0c1
 SHA1: bd26bd0a4d7c9a60d0af75a962ced322962d2f3f
