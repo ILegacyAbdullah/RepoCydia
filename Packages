@@ -40,6 +40,22 @@ Icon: https://adrienrl1.github.io/cydia/PackageIcon.png
 Name: AppDrop
 
 Package: com.ilegacy.store
+Version: 0.0.1-10+debug
+Architecture: iphoneos-arm
+Maintainer: ILegacyAbdullah
+Installed-Size: 380
+Depends: firmware (>= 7.0)
+Filename: ./debs/com.ilegacy.store_0.0.1-10+debug_iphoneos-arm.deb
+Size: 244428
+MD5sum: 57ab0689dd9189353bac813b422724b4
+SHA1: 4d47bab6ce0b9fbf1092afd4857e3e0a8f3a8d4f
+SHA256: a57faf29968deea0d632eecf65f90fed4e09d37c9db420eaef6f76ec0316fb18
+Section: Applications
+Description: Official iLegacy application store.
+Author: ILegacyAbdullah
+Name: iLegacy Store
+
+Package: com.ilegacy.store
 Version: 0.0.1-3+debug
 Architecture: iphoneos-arm
 Maintainer: ILegacyAbdullah
