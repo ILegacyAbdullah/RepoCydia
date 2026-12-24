@@ -135,6 +135,22 @@ Description: Official iLegacy application store.
 Author: ILegacyAbdullah
 Name: iLegacy Store
 
+Package: com.ilegacy.store
+Version: 0.0.1-9+debug
+Architecture: iphoneos-arm
+Maintainer: ILegacyAbdullah
+Installed-Size: 380
+Depends: firmware (>= 7.0)
+Filename: ./debs/com.ilegacy.store_0.0.1-9+debug_iphoneos-arm.deb
+Size: 245824
+MD5sum: e4a1c7c99e6451d9183e54ff8b85fe96
+SHA1: 1f9afaeacee538da39f9d42a4f772f3d725ed080
+SHA256: 0b1b39a5d18179435bb8bd34443b0c672b213d4f3c321e66153784ff6a1bdeca
+Section: Applications
+Description: Official iLegacy application store.
+Author: ILegacyAbdullah
+Name: iLegacy Store
+
 Package: kloader
 Version: 1.0
 Architecture: iphoneos-arm
