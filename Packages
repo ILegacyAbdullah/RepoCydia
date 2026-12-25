@@ -120,6 +120,22 @@ Author: ILegacyAbdullah
 Name: iLegacy Store
 
 Package: com.ilegacy.store
+Version: 0.0.1-19+debug
+Architecture: iphoneos-arm
+Maintainer: ILegacyAbdullah
+Installed-Size: 576
+Depends: firmware (>= 7.0)
+Filename: debs/com.ilegacy.store_0.0.1-19+debug_iphoneos-arm.deb
+Size: 434132
+MD5sum: c570ad0210b5754823896bf787cb2bc3
+SHA1: de9f4e068340b0771f363a8c4051330d074736be
+SHA256: 4c5a05dd0e94e3840c9386293f6ab73b0e9bb79c7a883b8e6936d78460cc1564
+Section: Applications
+Description: Official iLegacy application store.
+Author: ILegacyAbdullah
+Name: iLegacy Store
+
+Package: com.ilegacy.store
 Version: 0.0.1-3+debug
 Architecture: iphoneos-arm
 Maintainer: ILegacyAbdullah
